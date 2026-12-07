@@ -7,7 +7,7 @@ import { FaFacebook, FaGithub, FaLinkedin } from "react-icons/fa";
 const Intro = () => {
   const handleViewCV = () => {
     window.open(
-      "https://drive.google.com/file/d/1mfza9lVum2zmz0tpIiDnCNAofYGBivED/view?usp=drive_link",
+      "https://drive.google.com/file/d/1WKS4zFAAJ50XIVktMTsgkJwNoMMxt2-y/view?usp=sharing",
       "_blank"
     );
   };
