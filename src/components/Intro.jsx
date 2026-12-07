@@ -3,6 +3,7 @@ import MYImage from "../assets/myphoto1.png.png";
 import { TypeAnimation } from "react-type-animation";
 import "../components/Intro.css";
 import { FaFacebook, FaGithub, FaLinkedin } from "react-icons/fa";
+import ParticleBackground from "./ParticleBackground";
 
 const Intro = () => {
   const handleViewCV = () => {
@@ -13,8 +14,9 @@ const Intro = () => {
   };
 
   return (
-    <div className="bg-[#181818] text-white py-16">
-      <div className="container mx-auto px-8 md:px-16 lg:px-24 flex flex-col lg:flex-row items-center lg:items-start lg:justify-center">
+    <div className="relative overflow-hidden bg-[#181818] text-white py-16">
+      <ParticleBackground />
+      <div className="relative z-10 container mx-auto px-8 md:px-16 lg:px-24 flex flex-col lg:flex-row items-center lg:items-start lg:justify-center">
         <div className="imagebox mt-8 w-80 h-80 object-cover lg:w-[420px] lg:h-[420px]">
           <div className="content">
             <img src={MYImage} />
