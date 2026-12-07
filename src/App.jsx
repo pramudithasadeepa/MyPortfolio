@@ -7,6 +7,7 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import { useRef } from 'react';
 import Technologies from './components/Technologies';
+import ScrollToTopButton from './components/ScrollToTopButton';
 
 function App() {
   const introRef = useRef(null);
@@ -40,6 +41,7 @@ function App() {
         <Contact />
       </div>
       <Footer />
+      <ScrollToTopButton />
     </div>
   );
 }
