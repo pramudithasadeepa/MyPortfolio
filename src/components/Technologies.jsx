@@ -1,4 +1,3 @@
-import React from 'react'
 import html from "../assets/html.png";
 import mui from "../assets/mui.png";
 import react from "../assets/react.png";
@@ -17,8 +16,13 @@ import postman from "../assets/postman.png";
 import ps from "../assets/ps.png";
 import next from "../assets/next.png"
 import Typescript from "../assets/TypeScript.png"
-import graphql from "../assets/Graphql.png";
+import graphql from "../assets/GraphQL.png";
 import prisma from "../assets/prisma.png";
+import figma from "../assets/Figma.png";
+import Postgresql from "../assets/PostgresSQL.png";
+import vercel from "../assets/Vercel.png";
+import cloudflare from "../assets/Cloudflare.png";
+import firebase from "../assets/Firebase.png";
 
 
 const Tech1 = [
@@ -30,34 +34,35 @@ const Tech1 = [
   },
   {
     id: 2,
+    src: next,
+    title: "Next.js",
+    style: "shadow-blue-500",
+  },
+  {
+    id: 3,
     src: html,
     title: "Html",
     style: "shadow-orange-500",
   },
   {
-    id: 3,
+    id: 4,
     src: css,
     title: "CSS",
     style: "shadow-blue-500",
   },
   {
-    id: 4,
+    id: 5,
     src: mui,
     title: "MUI",
     style: "shadow-blue-500",
   },
   {
-    id: 5,
+    id: 6,
     src: tailwing,
     title: "Tailwing",
     style: "shadow-blue-500",
   },
-  {
-    id: 6,
-    src: next,
-    title: "Next.js",
-    style: "shadow-blue-500",
-  },
+
 
 
 ];
@@ -76,16 +81,16 @@ const Tech2 = [
     style: "shadow-gray-500",
   },
   {
-    id: 4,
+    id: 3,
     src: prisma,
     title: "prisma",
-    style: "shadow-green-500",
+    style: "shadow-gray-500",
   },
   {
     id: 4,
     src: graphql,
     title: "graphql",
-    style: "shadow-green-500",
+    style: "shadow-pink-500",
   },
 ];
 
@@ -104,25 +109,31 @@ const Tech3 = [
   },
   {
     id: 3,
+    src: Typescript,
+    title: "Typescript",
+    style: "shadow-blue-500",
+  },
+  {
+    id: 4,
     src: c,
     title: "C",
     style: "shadow-blue-500",
   },
   {
-    id: 4,
+    id: 5,
     src: python,
     title: "Python",
     style: "shadow-yellow-500",
   },
-  {
-    id: 7,
-    src: Typescript,
-    title: "Typescript",
-    style: "shadow-blue-500",
-  },
 ];
 
 const Tech4 = [
+  {
+    id: 1,
+    src: Postgresql,
+    title: "PostgreSQL",
+    style: "shadow-blue-500",
+  },
   {
     id: 3,
     src: mysql,
@@ -155,6 +166,24 @@ const Tech5 = [
     src: ps,
     title: "Photoshop",
     style: "shadow-blue-500",
+  },
+  {
+    id: 4,
+    src: figma,
+    title: "Figma",
+    style: "shadow-pink-500",
+  },
+  {
+    id: 6,
+    src: cloudflare,
+    title: "Cloudflare",
+    style: "shadow-orange-500",
+  },
+  {
+    id: 7,
+    src: firebase,
+    title: "Firebase",
+    style: "shadow-yellow-500",
   },
 ];
 
