@@ -1,6 +1,6 @@
 import React, { useRef, useEffect } from "react";
 import emailjs from "@emailjs/browser";
-import { FaEnvelope, FaMapMarkedAlt, FaPhone } from "react-icons/fa";
+import { FaEnvelope, FaMapMarkedAlt, FaPhone, FaWhatsapp } from "react-icons/fa";
 import Swal from "sweetalert2";
 import "../components/Contact.css";
 
@@ -90,6 +90,26 @@ export default function Contact() {
                 Southern Province,
                 <br /> Sri Lanka.
               </span>
+            </div>
+            <div className="mt-8 pt-6 border-t border-gray-800 mb-8 md:mb-0">
+              <h4 className="text-xl font-bold text-white mb-2">
+                Let&apos;s Connect on WhatsApp
+              </h4>
+              <p className="text-gray-300 text-sm sm:text-base mb-3">
+                Have a project in mind or a question? Feel free to reach out to
+                me directly on WhatsApp. I&apos;d be happy to hear from you.
+              </p>
+              <p className="text-sm text-gray-400 mb-4 flex items-center gap-2">
+              </p>
+              <a
+                href="https://wa.me/9476602618"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-black font-semibold px-5 py-2.5 rounded-lg transition-all duration-300 hover:scale-[1.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366]"
+              >
+                <FaWhatsapp className="text-xl" />
+                <span>Start a Conversation</span>
+              </a>
             </div>
           </div>
           <div className="flex-1 w-full">

@@ -13,7 +13,7 @@ const Intro = () => {
   };
 
   return (
-    <div className="bg-black text-white py-16">
+    <div className="bg-[#181818] text-white py-16">
       <div className="container mx-auto px-8 md:px-16 lg:px-24 flex flex-col lg:flex-row items-center lg:items-start lg:justify-center">
         <div className="imagebox mt-8 w-80 h-80 object-cover lg:w-[420px] lg:h-[420px]">
           <div className="content">
