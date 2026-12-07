@@ -16,6 +16,10 @@ const Intro = () => {
   return (
     <div className="relative overflow-hidden bg-[#181818] text-white py-16">
       <ParticleBackground />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-24 sm:h-32 z-[1] bg-gradient-to-b from-transparent to-black"
+      />
       <div className="relative z-10 container mx-auto px-8 md:px-16 lg:px-24 flex flex-col lg:flex-row items-center lg:items-start lg:justify-center">
         <div className="imagebox mt-8 w-80 h-80 object-cover lg:w-[420px] lg:h-[420px]">
           <div className="content">
