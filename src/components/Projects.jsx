@@ -2,7 +2,9 @@ import React from "react";
 import project1 from "../assets/project1.jpeg";
 import project2 from "../assets/project2.jpg";
 import portimage from "../assets/portimage.png";
-import {FaGithub} from "react-icons/fa";
+import maduTseylon from "../assets/project/madu-tseylon.png";
+import dinemark from "../assets/project/dinemark.png";
+import { FaGithub, FaGlobe } from "react-icons/fa";
 
 const projects = [
   {
@@ -45,6 +47,35 @@ const projects = [
     gname:"Github LInk :",
     gicon:<FaGithub />,
     github: "https://github.com/pramudithasadeepa/MyPortfolio",
+  },
+  {
+    id: 4,
+    name: "Madu Tseylon",
+    discription: "Sri Lankan Tourism & Tour Packages Platform",
+    description2:
+      "A professional Sri Lankan tourism website designed to showcase travel destinations, tour packages, and travel experiences. The website helps international travelers explore Sri Lanka and discover customized tour packages.",
+    image: maduTseylon,
+    technologies: "React, TypeScript, Vite, Tailwind CSS",
+    imageWidth: "100%",
+    imageHeight: "200px",
+    gname: "Website :",
+    gicon: <FaGlobe />,
+    github: "https://madutseylon.com/",
+  },
+  {
+    id: 5,
+    name: "Dinemark",
+    discription: "Personal Dining Experience Management Platform",
+    description2:
+      "A dining experience management platform that allows users to track visited restaurants, add ratings and reviews, save places to try, and search and filter their restaurant collections. Includes secure authentication, image uploads, and a responsive user interface.",
+    image: dinemark,
+    technologies:
+      "Next.js, TypeScript, Node.js, Express.js, Prisma, PostgreSQL, Firebase Authentication",
+    imageWidth: "100%",
+    imageHeight: "200px",
+    gname: "Website :",
+    gicon: <FaGlobe />,
+    github: "https://www.dinemark.online/",
   },
 ];
 
