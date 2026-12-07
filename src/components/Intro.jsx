@@ -3,18 +3,24 @@ import MYImage from "../assets/myphoto1.png.png";
 import { TypeAnimation } from "react-type-animation";
 import "../components/Intro.css";
 import { FaFacebook, FaGithub, FaLinkedin } from "react-icons/fa";
+import ParticleBackground from "./ParticleBackground";
 
 const Intro = () => {
   const handleViewCV = () => {
     window.open(
-      "https://drive.google.com/file/d/1mfza9lVum2zmz0tpIiDnCNAofYGBivED/view?usp=drive_link",
+      "https://drive.google.com/file/d/1WKS4zFAAJ50XIVktMTsgkJwNoMMxt2-y/view?usp=sharing",
       "_blank"
     );
   };
 
   return (
-    <div className="bg-black text-white py-16">
-      <div className="container mx-auto px-8 md:px-16 lg:px-24 flex flex-col lg:flex-row items-center lg:items-start lg:justify-center">
+    <div className="relative overflow-hidden bg-[#181818] text-white py-16">
+      <ParticleBackground />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-24 sm:h-32 z-[1] bg-gradient-to-b from-transparent to-black"
+      />
+      <div className="relative z-10 container mx-auto px-8 md:px-16 lg:px-24 flex flex-col lg:flex-row items-center lg:items-start lg:justify-center">
         <div className="imagebox mt-8 w-80 h-80 object-cover lg:w-[420px] lg:h-[420px]">
           <div className="content">
             <img src={MYImage} />
@@ -88,6 +94,8 @@ const Intro = () => {
               </span>
             </a>
           </div>
+
+          
         </div>
       </div>
     </div>

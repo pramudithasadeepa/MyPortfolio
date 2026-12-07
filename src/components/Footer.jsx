@@ -3,8 +3,12 @@ import { FaFacebook, FaGithub, FaLinkedin} from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-8">
-      <div className="container mx-auto px-8 md:px-16 lg:px-24">
+    <footer className="relative overflow-hidden bg-[#181818] text-white py-8">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-24 sm:h-32 z-0 bg-gradient-to-b from-black to-transparent"
+      />
+      <div className="relative z-10 container mx-auto px-8 md:px-16 lg:px-24">
         <div
           className="border-t border-gray-600 pt-4 md:flex-row 
           justify-between items-center"
