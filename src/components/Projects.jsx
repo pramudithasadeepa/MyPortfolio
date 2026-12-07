@@ -4,6 +4,7 @@ import project2 from "../assets/project2.jpg";
 import portimage from "../assets/portimage.png";
 import maduTseylon from "../assets/project/madu-tseylon.png";
 import dinemark from "../assets/project/dinemark.png";
+import haxtaglab from "../assets/project/haxtaglab.png";
 import { FaGithub, FaGlobe } from "react-icons/fa";
 
 const projects = [
@@ -76,6 +77,20 @@ const projects = [
     gname: "Website :",
     gicon: <FaGlobe />,
     github: "https://www.dinemark.online/",
+  },
+  {
+    id: 6,
+    name: "HAXTAGLAB",
+    discription: "Founder & Software Engineer (My Own Business)",
+    description2:
+      "HAXTAGLAB is my own digital studio focused on building modern websites, web applications, and digital solutions for businesses. I founded this business and work on developing and managing its digital products and services.",
+    image: haxtaglab,
+    technologies: "React, TypeScript, Tailwind CSS",
+    imageWidth: "100%",
+    imageHeight: "200px",
+    gname: "Website :",
+    gicon: <FaGlobe />,
+    github: "https://haxtaglab.digital/",
   },
 ];
 
